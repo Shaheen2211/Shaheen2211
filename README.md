@@ -13,7 +13,6 @@ Salesforce CRM
 AWS Cloud
 CI/CD
 Terraform
-🚀 Career Goal Transitioning into Cloud and DevOps Engineering through hands-on projects and continuous learning.
 
 📂 Areas of Interest
 
